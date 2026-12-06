@@ -1,0 +1,15 @@
+# Terraform working files (never publish these)
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+tfplan
+*.tfplan
+crash.log
+
+# Python virtual environments
+.venv/
+
+# OS noise
+.DS_Store
